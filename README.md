@@ -43,7 +43,17 @@ Tecnologías utilizadas en el proyecto: Next.js, React, Node.js, HTML, CSS, Java
 | Automatización con IA | Experimentación y optimización de tareas |
 | IBM watsonx.ai | Proyecto académico individual aprobado en 2026, con práctica de la plataforma y gobernanza de IA |
 
-Los laboratorios y áreas de práctica se describen como experiencia personal o académica. No se presentan como repositorios públicos ya publicados; la documentación se incorporará cuando esté disponible.
+Los laboratorios y áreas de práctica se describen como experiencia personal o académica. Las fichas siguientes documentan su alcance actual, sin presentar resultados o repositorios no verificados.
+
+### Fichas individuales
+
+- [Horizonte Inhabitual](proyectos/horizonte-inhabitual.md)
+- [Homelab — Linux y virtualización](proyectos/homelab.md)
+- [Inteligencia artificial local](proyectos/ia-local.md)
+- [Ciberseguridad](proyectos/ciberseguridad.md)
+- [Hardware y electrónica](proyectos/hardware-electronica.md)
+- [Automatización mediante IA](proyectos/automatizacion-ia.md)
+- [Proyecto académico IBM watsonx.ai](proyectos/ibm-watsonx.md)
 
 ## Formación y credenciales
 
