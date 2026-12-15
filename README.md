@@ -9,6 +9,12 @@ Buenos Aires, Argentina
 
 Profesional con trayectoria laboral desde 2013 en atención al cliente, gestión operativa, administración y liderazgo de equipos. Formación práctica en informática y electrónica desde 2014, experiencia como socio de un taller de reparaciones y servicios técnicos independientes. Actualmente busco orientar mi desarrollo hacia el sector tecnológico, integrando mi experiencia empresarial con el soporte informático, la infraestructura y la inteligencia artificial aplicada.
 
+## Experiencia técnica reciente
+
+**Metadata VE — Técnico freelance en electrónica e informática** · Febrero de 2022 – actualidad · Buenos Aires, Argentina.
+
+Colaboración por proyectos (1–2 mensuales) para clientes particulares y empresas: reparación de placas de PC, notebooks, monitores y equipos de audio M-Audio y Focusrite; armado de equipos informáticos, configuración de redes y conectividad, armado y comprobación de cableado RJ45. [Ficha técnica](proyectos/hardware-electronica.md) · [Sitio de Metadata VE](https://metadatave.com/).
+
 ## Competencias técnicas
 
 ![Windows](https://img.shields.io/badge/Windows-174559?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-374151?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-374151?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-374151?style=flat-square&logo=github&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-174559?style=flat-square&logo=ollama&logoColor=white)
