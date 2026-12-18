@@ -3,7 +3,7 @@
 **Profesional multidisciplinario orientado a la tecnología**  
 Buenos Aires, Argentina
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-174559?style=flat-square)](https://www.linkedin.com/in/luis-vargas-Hefesto) [![Credly](https://img.shields.io/badge/Credly-374151?style=flat-square)](https://www.credly.com/users/luis-vargas.aa3b15bc/badges/credly) [![Horizonte Inhabitual](https://img.shields.io/badge/Horizonte%20Inhabitual-174559?style=flat-square)](https://horizonte-inhabitual-i8gijaof2-vargaslcgithubs-projects.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-174559?style=flat-square)](https://www.linkedin.com/in/luis-vargas-Hefesto) [![Credly](https://img.shields.io/badge/Credly-374151?style=flat-square)](https://www.credly.com/users/luis-vargas.aa3b15bc/badges/credly) [![Horizonte Inhabitual](https://img.shields.io/badge/Horizonte%20Inhabitual-174559?style=flat-square)](https://horizonteinhabitual.com/)
 
 ## Sobre mí
 
@@ -30,7 +30,7 @@ Colaboración por proyectos (1–2 mensuales) para clientes particulares y empre
 ## Portafolio
 
 ### Horizonte Inhabitual · 2026
-**Cofundador y responsable técnico** · [Sitio web](https://horizonte-inhabitual-i8gijaof2-vargaslcgithubs-projects.vercel.app/)
+**Cofundador y responsable técnico** · [Sitio web](https://horizonteinhabitual.com/)
 
 Plataforma de divulgación médica sin fines de lucro. Mi participación comprende arquitectura del sitio, UI/UX, generación de código asistida por IA, diagnóstico de incidencias, gestión de dependencias, pruebas, control de versiones, despliegue, dominios/DNS, mantenimiento y evaluación de seguridad y privacidad.
 
