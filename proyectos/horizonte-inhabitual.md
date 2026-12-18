@@ -16,7 +16,7 @@ Next.js, React, Node.js, HTML, CSS, JavaScript, TypeScript, Tailwind CSS, npm, P
 
 ## Evidencias y alcance de la documentación
 
-[Sitio web](https://horizonte-inhabitual-i8gijaof2-vargaslcgithubs-projects.vercel.app/). El código fuente no se publica en esta ficha.
+[Sitio web](https://horizonteinhabitual.com/). El código fuente no se publica en esta ficha.
 
 ## Próximos pasos de documentación
 
